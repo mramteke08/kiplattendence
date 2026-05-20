@@ -1,0 +1,8 @@
+
+> kiplpunch-backend@1.0.0 dev
+> node server.js
+
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on port 5000
+Connected to MySQL database
